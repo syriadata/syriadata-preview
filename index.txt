@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/syriadata-preview/_next/static/chunks/3qfy96eoyh-ek.js"
+3:"/syriadata-preview/_next/static/chunks/42eah9ll0nrik.js"
+4:"/syriadata-preview/_next/static/chunks/2f697d39tynyq.js"
+5:"LanguageProvider"
+6:I[11110,["$2","$3","$4"],"$5"]
+7:I[3020,["$2","$3","$4"],"default"]
+8:I[39756,["$2","$3","$4"],"default"]
+9:I[37457,["$2","$3","$4"],"default"]
+a:"/syriadata-preview/_next/static/chunks/3cut_6ehfg4v3.js"
+b:I[29306,["$2","$3","$4","$a"],"default"]
+d:I[47257,["$2","$3","$4"],"ClientPageRoot"]
+e:"/syriadata-preview/_next/static/chunks/41sne13b2nn_h.js"
+f:I[52683,["$2","$3","$4","$e"],"default"]
+12:I[97367,["$2","$3","$4"],"OutletBoundary"]
+13:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$2","$3","$4"],"$15"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3","$4"],"$18"]
+1b:I[68027,["$2","$3","$4"],"default",1]
+:HL["/syriadata-preview/_next/static/chunks/3gdt8tq2udoms.css","style"]
+:HL["/syriadata-preview/_next/static/media/420d6ef977b34540-s.p.0-uv4l43gdmt7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/syriadata-preview/_next/static/media/861d9be630ba44be-s.p.0da8nscnv1nkd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/syriadata-preview/_next/static/media/8a0c322f60e47dd1-s.p.3ihiqn4pviisd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/syriadata-preview/_next/static/media/941d061a2bd9e7fe-s.p.3ik2qu-u9tgho.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/syriadata-preview/_next/static/media/c6a5c2fdc12da45c-s.p.17-aodiw50953.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Ld",null,{"Component":"$f","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@10","$@11"]}}],[["$","script","script-0",{"src":"/syriadata-preview/_next/static/chunks/41sne13b2nn_h.js","async":true,"nonce":"$undefined"}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/syriadata-preview/_next/static/chunks/3gdt8tq2udoms.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/syriadata-preview/_next/static/chunks/3qfy96eoyh-ek.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/syriadata-preview/_next/static/chunks/42eah9ll0nrik.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/syriadata-preview/_next/static/chunks/2f697d39tynyq.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","className":"YL7CLG_variable FJFKFa_variable","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L6",null,{"children":[["$","$L7",null,{}],["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L9",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lb",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[["$","link","0",{"rel":"stylesheet","href":"/syriadata-preview/_next/static/chunks/3gdt8tq2udoms.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"8SM_0YYucnhWTCoCoOg9X"}
+10:{}
+11:"$c:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1c:I[27201,["$2","$3","$4"],"IconMark"]
+14:null
+1a:[["$","title","0",{"children":"بيانات سوريا | SyriaData"}],["$","meta","1",{"name":"description","content":"بيانات وإحصاءات ومصادر بحثية عن سوريا"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/syriadata-preview/favicon.ico"}],["$","$L1c","4",{}]]
