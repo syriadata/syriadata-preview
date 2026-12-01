@@ -1,4 +1,4 @@
-:HL["/syriadata-preview/_next/static/chunks/0ilgytedmcdnx.css","style"]
+:HL["/syriadata-preview/_next/static/chunks/071h2y-h1o58e.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"GMFYyKKjGBJWuraRThfcB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"8DK0Wjgoh4I6_t5K25PzT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
