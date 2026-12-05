@@ -1,0 +1,38 @@
+1:"$Sreact.fragment"
+2:"/syriadata-preview/_next/static/chunks/0sskdbp2ko942.js"
+3:"/syriadata-preview/_next/static/chunks/1j3y9wxa8r9_b.js"
+4:"LanguageProvider"
+5:I[11110,["$2","$3"],"$4"]
+6:I[3020,["$2","$3"],"default"]
+7:I[39756,["$2","$3"],"default"]
+8:I[37457,["$2","$3"],"default"]
+9:"/syriadata-preview/_next/static/chunks/3cut_6ehfg4v3.js"
+a:I[29306,["$2","$3","$9"],"default"]
+11:I[97367,["$2","$3"],"OutletBoundary"]
+12:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$2","$3"],"$14"]
+17:"MetadataBoundary"
+18:I[97367,["$2","$3"],"$17"]
+1a:I[68027,["$2","$3"],"default",1]
+:HL["/syriadata-preview/_next/static/chunks/1ddycmmgchp8s.css","style"]
+:HL["/syriadata-preview/_next/static/media/420d6ef977b34540-s.p.0-uv4l43gdmt7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/syriadata-preview/_next/static/media/861d9be630ba44be-s.p.0da8nscnv1nkd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/syriadata-preview/_next/static/media/8a0c322f60e47dd1-s.p.3ihiqn4pviisd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/syriadata-preview/_next/static/media/941d061a2bd9e7fe-s.p.3ik2qu-u9tgho.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/syriadata-preview/_next/static/media/c6a5c2fdc12da45c-s.p.17-aodiw50953.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+c:X
+f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L10",[["$","script","script-0",{"src":"/syriadata-preview/_next/static/chunks/25_eg8wn8yp01.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/syriadata-preview/_next/static/chunks/3p4qd4wrhgisn.js","async":true,"nonce":"$undefined"}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":false,"v":null}}]]
+e:[["children",{"s":{"n":"slug","t":"d","k":"us-census-idb","s":[]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qf"}]]
+d:[["children",{"s":"datasets","h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qe"}]]
+b:[["children",{"s":"guide","h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qd"}]]
+0:{"P":null,"c":["","guide","datasets","us-census-idb",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/syriadata-preview/_next/static/chunks/1ddycmmgchp8s.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/syriadata-preview/_next/static/chunks/0sskdbp2ko942.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/syriadata-preview/_next/static/chunks/1j3y9wxa8r9_b.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","className":"YL7CLG_variable FJFKFa_variable","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L5",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$La",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":"$L16"}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":"$L19"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1a",[["$","link","0",{"rel":"stylesheet","href":"/syriadata-preview/_next/static/chunks/1ddycmmgchp8s.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"DpRoEd3yintEZINQmuIGJ"}
+1b:"/syriadata-preview/_next/static/chunks/25_eg8wn8yp01.js"
+1c:"/syriadata-preview/_next/static/chunks/3p4qd4wrhgisn.js"
+1d:I[80912,["$2","$3","$1b","$1c"],"default"]
+c:C
+10:["$","$L1d",null,{"dataset":{"slug":"us-census-idb","aliases":["IDB","US Census"],"guideSourceUrl":"https://www.census.gov/programs-surveys/international-programs/about/idb.html","publisherUrl":"https://www.census.gov/programs-surveys/international-programs/data/tools/international-data-base/idb-release-notes/2026.html","title":{"ar":"قاعدة البيانات الدولية للسكان","en":"International Database"},"description":{"ar":"سلاسل سوريا من مكتب الإحصاء الأميركي.","en":"Syria series from the U.S. Census Bureau."},"explorerHref":"/stats/population/","releases":[{"id":"2026-11","label":{"ar":"إصدار تشرين الثاني 2026","en":"November 2026 release"},"sourceUrl":"https://www.census.gov/data-tools/demo/data/idb/dataset/idbzip.zip","capturedOn":"2026-12-05","coverage":"1950–2100","termsUrl":"https://www.census.gov/about/policies/citation.html","files":[{"label":{"ar":"تنزيل مستخرج سوريا (JSON)","en":"Download Syria extract (JSON)"},"href":"/data/syria-population-idb2026.json","kind":"extract"}]}]}}]
+16:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1e:I[27201,["$2","$3"],"IconMark"]
+13:null
+19:[["$","title","0",{"children":"قاعدة البيانات الدولية للسكان | SyriaData"}],["$","meta","1",{"name":"description","content":"سلاسل سوريا من مكتب الإحصاء الأميركي."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://syriadata.net/guide/datasets/us-census-idb/"}],["$","link","4",{"rel":"icon","href":"/syriadata-preview/favicon.ico"}],["$","$L1e","5",{}]]
