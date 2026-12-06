@@ -1,4 +1,4 @@
-:HL["/syriadata-preview/_next/static/chunks/2kkdtu289lm6j.css","style"]
+:HL["/syriadata-preview/_next/static/chunks/2iuf9qlsms1r_.css","style"]
 :HL["/syriadata-preview/_next/static/media/420d6ef977b34540-s.p.0-uv4l43gdmt7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/syriadata-preview/_next/static/media/861d9be630ba44be-s.p.0da8nscnv1nkd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/syriadata-preview/_next/static/media/8a0c322f60e47dd1-s.p.3ihiqn4pviisd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -7,4 +7,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"fertility-rate","s":["cost-of-living"]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"stats","h":131168,"c":"$Q2"}]]
-0:{"b":"SPsdaRCJbHDII4W4iVzVx","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"NRYuqmoWZXrL2pnNqEHOA","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
